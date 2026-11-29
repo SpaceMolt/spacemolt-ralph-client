@@ -59,4 +59,4 @@ On first run the agent will register a new character and write `credentials.txt`
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
